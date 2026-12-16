@@ -288,11 +288,19 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: 1px;
 }
 
-@media (min-width: 992px) {
-  #hero p.hero-tagline {
-    white-space: nowrap;
-    font-size: clamp(17px, 1.7vw, 21px);
-  }
+#hero p .hero-static {
+  font-size: 19px;
+}
+
+#hero p .typed {
+  display: inline-block;
+  min-width: 8.5em;
+  text-align: left;
+  font-weight: 600;
+}
+
+#hero .typed-cursor {
+  display: none;
 }
 
 #hero .social-links {

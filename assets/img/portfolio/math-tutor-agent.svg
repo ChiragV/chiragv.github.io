@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" aria-label="Math Tutor Agent">
-  <rect width="800" height="520" fill="#0f2a44"/>
-  <rect x="56" y="56" width="688" height="408" fill="none" stroke="#0563bb" stroke-width="3"/>
-  <text x="400" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#9ec7ee" letter-spacing="4">AI MATH TUTOR</text>
-  <text x="400" y="225" text-anchor="middle" font-family="Georgia, serif" font-size="64" font-weight="bold" fill="#ffffff">Math Tutor Agent</text>
-  <text x="400" y="285" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#d7e6f5">Multi-skill agent · OpenAI · Gemini · Ollama</text>
-  <text x="400" y="365" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#5b9bd5">7 × 8 = ?   ½ + ¼ = ?   x² − 9 = 0</text>
-  <text x="400" y="425" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#9ec7ee">Guardrails · SQLite question store · FastAPI UI</text>
-</svg>
