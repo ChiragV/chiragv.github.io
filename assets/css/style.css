@@ -288,6 +288,13 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: 1px;
 }
 
+@media (min-width: 992px) {
+  #hero p.hero-tagline {
+    white-space: nowrap;
+    font-size: clamp(17px, 1.7vw, 21px);
+  }
+}
+
 #hero .social-links {
   margin-top: 30px;
 }
